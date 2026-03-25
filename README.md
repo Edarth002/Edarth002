@@ -11,7 +11,7 @@
 - 💻  Currently working on: [Internship Finder](https://internship-finder-omega.vercel.app/)
 - 🧠  Building **Web Applications**
 - 🤝  Open to collaborating on **JavaScript, Java, and Python projects**
-- ⚡  Fun fact: I am the Flash**
+- ⚡  Fun fact: I am the Flash
 
 ---
 
