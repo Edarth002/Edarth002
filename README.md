@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Arthur Onyeanusi</h1> 
 <p align="center">==========================================================================</p>
 
-<h3 align="center">Full Stack Web Developer | Tech Writer</h3>
+<h3 align="center">Full Stack Web Developer</h3>
 
 ---
 
