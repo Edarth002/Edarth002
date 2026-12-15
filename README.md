@@ -40,8 +40,11 @@
 <a href="https://www.mongodb.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" width="40" height="40"/></a>
 <a href="https://tailwindcss.com/" target="_blank"><img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" width="40" height="40"/></a>
 <a href="https://www.figma.com/" target="_blank"><img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" width="40" height="40"/></a>
+<a href="https://www.rust-lang.org/" target="_blank">
+  <img src="https://www.vectorlogo.zone/logos/rust-lang/rust-lang-icon.svg" width="40" height="40" style="background-color: white; padding: 4px; border-radius: 6px;"/>
+</a>
 </p>
-<a href="https://www.rust-lang.org/" target="_blank"><img src="https://www.vectorlogo.zone/logos/rust-lang/rust-lang-ar21.svg" width="40" height="40"/></a>
+
 
 
 ---
