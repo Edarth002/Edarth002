@@ -41,7 +41,9 @@
 <a href="https://tailwindcss.com/" target="_blank"><img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" width="40" height="40"/></a>
 <a href="https://www.figma.com/" target="_blank"><img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" width="40" height="40"/></a>
 </p>
-<a href="https://www.rust-lang.org/" target="_blank"><img src="https://vectorlogo.zone" width="40" height="40"/></a>
+<a href="https://www.rust-lang.org/" target="_blank"><img src="https://www.vectorlogo.zone/?q=rust" width="40" height="40"/></a>
+
+
 ---
 
 ### 📊 GitHub Stats & Activity
